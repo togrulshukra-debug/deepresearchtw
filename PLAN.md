@@ -231,3 +231,31 @@ Weights: accessibility 35% · English confirmed 25% · employer/market 20% · qu
 2. **OVGU Magdeburg** — MSc International Management, Marketing & Entrepreneurship (avoid their Financial Economics and Operations Research & Business Analytics — GPA cutoff + "computer science essential"). `[CONF]`
 
 > **Important trade-off:** "Highest-ranked" ≠ "best for you." For applied analytics jobs, a Fachhochschule's industry ties + practical training beat a theoretical econ master. Passau is more prestigious but more quantitative — which fights your "zero coding, no heavy math" constraint. The FH route (Aschaffenburg / RheinMain / HTW Berlin) is both easier to enter and more job-aligned.
+
+
+---
+
+## 🏅 HIGHEST-REGARDED FACHHOCHSCHULE / HAW (UNIVERSITY OF APPLIED SCIENCES) FOR YOU
+
+**The trade-off your rules create:** Germany's most prestigious public business UAS are eliminated by your own constraints —
+- **ESB Business School (Reutlingen University)** — #1 public FH business school, **AACSB-accredited (top ~5% worldwide)** ([Wikipedia](https://en.wikipedia.org/wiki/ESB_Business_School), [AACSB](https://www.aacsb.edu/accredited/r/reutlingen-university)) → **Baden-Württemberg (€1,500/sem) → excluded.**
+- **Pforzheim Business School, Hochschule Mannheim** — also top-tier FH business → **Baden-Württemberg → excluded.**
+- **Hochschule München (HM)** — top Bavarian HAW, but master's are **"mostly German, B2 required"** + need converted grade **"good"** (≈≤2.5) ([HM](https://hm.edu/en/your_stay_at_hm/students/fulltime/application_master.en.html)) → your German 3.1 + English-only requirement **exclude it twice over.**
+
+**Best / highest-regarded FH–HAW that actually fits you:**
+
+| Rank | UAS/HAW | Reputation | Fits you? | Confidence |
+|---|---|---|---|---|
+| 1 | **HWR Berlin** (Berlin School of Economics & Law) | Most reputable public business UAS outside BW | English MSc exists but **gated by 10 ECTS CS/BIS + 10 quant + 10 BA prereqs** | `[EST]`/`[CONF]` |
+| 2 | **HTW Berlin** | Largest Berlin UAS, solid | **English MA International Business, no CS prereq → accessible** | `[CONF]` |
+| 3 | **TH Köln** | One of Germany's largest, well-regarded | English IS track; verify prereqs | `[CONF]`/`[UNC]` |
+| 4 | **Frankfurt UAS** | Solid in Rhein-Main/finance corridor | No confirmed English business-analytics master — verify | `[UNC]` |
+| 5 | **Hochschule RheinMain (Wiesbaden)** | Good regional reputation | **English MA Intl Management, no CS prereq, ~40 min to Frankfurt** | `[CONF]` |
+| 6 | **TH Aschaffenburg** | Rising, Rhein-Main industry ties | **English MA Intl Management, no CS prereq, 45 min to Frankfurt; easiest admit** | `[CONF]` |
+
+Use **[CHE Hochschulranking](https://www.che.de/ranking/)** (the authoritative German FH ranking — FHs are absent from QS/THE). `[CONF]`
+
+**Bottom line:**
+- Highest-regarded FH that fits = **HWR Berlin** (if transcript clears its quant + CS/BIS ECTS gate).
+- Highest-regarded FH you can definitely enter = **HTW Berlin** (no CS prereq); safest Frankfurt-adjacent admits = **RheinMain / Aschaffenburg**.
+- If you ever relax the Baden-Württemberg rule, **ESB Reutlingen** is the real prestige jump (€1,500/sem — still far below private cost, AACSB, near the Frankfurt region). Worth reconsidering.
