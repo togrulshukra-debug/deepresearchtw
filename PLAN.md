@@ -259,3 +259,29 @@ Use **[CHE Hochschulranking](https://www.che.de/ranking/)** (the authoritative G
 - Highest-regarded FH that fits = **HWR Berlin** (if transcript clears its quant + CS/BIS ECTS gate).
 - Highest-regarded FH you can definitely enter = **HTW Berlin** (no CS prereq); safest Frankfurt-adjacent admits = **RheinMain / Aschaffenburg**.
 - If you ever relax the Baden-Württemberg rule, **ESB Reutlingen** is the real prestige jump (€1,500/sem — still far below private cost, AACSB, near the Frankfurt region). Worth reconsidering.
+
+
+---
+
+## 🎯 CORRECTION: BEST PROGRAM FOR AN *ANALYTICS* GOAL (free + public + English)
+
+HTW Berlin was wrong for an analytics goal: its **only data program ("Project Management & Data Science") costs €17,600** (€4,400/sem) + 1yr work experience + IELTS 7.0 ([source](https://www.mygermanuniversity.com/master/project-management-and-data-science/1213)); its *free* master is general International Business, not analytics. `[CONF]`
+
+**The genuine free + public + English + analytics-accessible shortlist:**
+
+| Rank | Program | Free? | Analytics? | Gate | Confidence |
+|---|---|---|---|---|---|
+| 1 | **HWR Berlin — MSc Business Intelligence & Process Management** | ✅ tuition-free (semester fee only) | ✅ literally "Business Intelligence" | BA 10 + Quant/DB 10 + **CS/BIS 10 ECTS**; 210 ECTS; uni-assist; deadline ~15 Mar–15 May; winter only | `[CONF]` |
+| 2 | **OVGU Magdeburg — MSc Operations Research & Business Analytics** | ✅ free | ✅ business analytics | 45 ECTS biz/econ + **20 ECTS quantitative methods**; math-heavy | `[CONF]` |
+| 3 | **Neu-Ulm (HNU) — MSc Information Management & Business Analytics** | ✅ free (Bavaria) | ✅ | ~30 ECTS CS/IT prereq (hardest gate) | `[CONF]` |
+
+**Decisive pick = HWR Berlin** (tuition-free confirmed: "only a semester fee to cover administration + semester ticket" — [HWR FAQ](https://www.hwr-berlin.de/en/hwr-berlin/departments-and-bps/department-2-cooperative-studies-business-technology/applying/faq-applications/)). The single deciding question: does your transcript show ~10 ECTS in Information Systems / MIS / Wirtschaftsinformatik / computing? If yes → apply as #1.
+
+**Reality:** true "Data Analytics / Data Science" English master's at public FHs are mostly fee-based (HTW Berlin €17.6k, THWS €16.5k), private (Frankfurt School €35.5k, Gisma), or CS-prereq-heavy. For a zero-coding business grad, **BI & Process Management at HWR Berlin is the sweet spot.** Aschaffenburg/RheinMain (general International Management) are the safety net only if all three analytics gates block you.
+
+## 📊 LIVE CHE RANKING STATUS (May 2026)
+
+- CHE Ranking **2026/27 is live now**, covering **law/economics/social sciences → BWL & Business Informatics are freshly updated** ([CHE](https://www.che.de/en/2025/kick-off-for-the-che-ranking-2026/)). `[CONF]`
+- **CHE has no overall "#1" by design** — criteria are "not weighted, nor combined"; officially "there is no best institution" ([Uni Jena/CHE](https://uni-jena.de/en/che-ranking)). `[CONF]`
+- Confirmed top-group performers relevant here: **UAS7 public universities** (HTW Berlin, TH Köln, HAW Hamburg, HS Bremen, HM, FH Münster, HS Osnabrück) earned **top CHE grades in BWL/Business Informatics** ([UAS7](https://www.uas7.org/en/blog/cheranking-top-scores-business-economics-programs-uas7-universities)). `[CONF]`
+- The per-school interactive table blocks scraping (DAAD HTTP 403, che.de won't render). Read it live: [DAAD CHE tool](https://www.daad.de/en/studying-in-germany/universities/che-ranking/) → Business Administration / Business Informatics → sort by "Contact with work environment."
