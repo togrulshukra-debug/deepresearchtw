@@ -206,3 +206,28 @@ Weights: accessibility 35% · English confirmed 25% · employer/market 20% · qu
 3. Debt math is honest: **the master buys the Blue Card salary that clears the debt after graduation**, not during study.
 
 *Sources: bundesregierung.de, make-it-in-germany.com, bamf.de, hwr-berlin.de, fhws.de/thws.de, th-koeln.de, ovgu.de, hs-rm.de, th-ab.de, htw-berlin.de, uni-assist.de, che.de, weforum.org (Future of Jobs 2025), tk.de, learn.microsoft.com, kaggle.com. Figures verified to the best available May 2026 data; re-verify before acting.*
+
+
+---
+
+## 🎯 HIGHEST-RANKED RESEARCH UNIVERSITY (Universität, not FH) YOU CAN REALISTICALLY GET INTO
+
+**Answer: University of Passau — MSc International Economics and Business.**
+
+| Factor | Detail | Confidence |
+|---|---|---|
+| Type | Proper public **research university** (not an FH), Bavaria | `[CONF]` |
+| Ranking | Well-regarded for business/economics; appears in THE/QS global tables (~top 350–450 band), strong nationally in CHE for BWL/VWL | `[EST/UNC]` verify current year |
+| Tuition | **~€0/semester** (Bavaria, public) + small semester fee | `[CONF]` |
+| Language | **English-taught** ([uni-passau.de/en/msc-ieb](https://www.uni-passau.de/en/msc-ieb)) | `[CONF]` |
+| English req | **IELTS 5.5** (unusually lenient) | `[CONF]` aggregator |
+| Deadline | Winter 2026 intake **~30 June 2026** | `[CONF]` verify |
+| Catch | **Economics / empirical-methods leaning** (micro/macro theory + empirical economics). Confirm no hard GPA cutoff blocks a German 3.1, and that your transcript shows some quant/econ ECTS | `[UNC]` confirm directly |
+
+**Why this is the realistic ceiling:** your German **3.1 is below the 2.5–3.0 GPA cutoff** most "name" universities use. Evidence: OVGU Magdeburg's MSc Financial Economics requires **"2.9 or better"** → a 3.1 is rejected there ([OVGU](https://ovgu.de/unimagdeburg/en/Study/Study+Programmes/Master/Financial+Economics.html)) `[CONF]`. So LMU Munich, Goethe Frankfurt, Cologne, Münster, Humboldt Berlin, FAU (and Mannheim, already excluded as BW) are **out of reach at 3.1** and also demand 30+ ECTS of math/stats. Passau is reachable because it has **no hard GPA wall** and low English requirements.
+
+**Backup universities (lower ranked, very accessible):**
+1. **European University Viadrina (Frankfurt/Oder)** — MSc International Business Administration. English, public, IELTS 6.5. Gate: ~30 ECTS across math/stats/business-informatics/micro/macro (usually satisfiable from a business degree). ([Mastersportal](https://www.mastersportal.com/studies/13602/international-business-administration.html)) `[CONF]`
+2. **OVGU Magdeburg** — MSc International Management, Marketing & Entrepreneurship (avoid their Financial Economics and Operations Research & Business Analytics — GPA cutoff + "computer science essential"). `[CONF]`
+
+> **Important trade-off:** "Highest-ranked" ≠ "best for you." For applied analytics jobs, a Fachhochschule's industry ties + practical training beat a theoretical econ master. Passau is more prestigious but more quantitative — which fights your "zero coding, no heavy math" constraint. The FH route (Aschaffenburg / RheinMain / HTW Berlin) is both easier to enter and more job-aligned.
